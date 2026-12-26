@@ -8,55 +8,6 @@
  "masa_aktif": "30 HARI",
  "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
  {
- "id": 70,
- "name": "XL OPOK",
- "desc": "Config Untuk INTERNET GRATIS TANPA KUOTA",
- "price": 15000,
- "cat": "XL",
- "masa_aktif": "30 HARI",
- "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
- {
- "id": 71,
- "name": "XL OPOK",
- "desc": "Config Untuk INTERNET GRATIS TANPA KUOTA",
- "price": 10000,
- "cat": "XL",
- "masa_aktif": "15 HARI",
- "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
- {
- "id": 72,
- "name": "XL OPOK",
- "desc": "Config Untuk INTERNET GRATIS TANPA KUOTA",
- "price": 5000,
- "cat": "XL",
- "masa_aktif": "7 HARI",
- "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
-{
-  "id": 73,
- "name": "Slowdns",
- "desc": "Config Untuk INTERNET GRATIS TANPA KUOTA",
- "price": 15000,
- "cat": "slowdns",
- "masa_aktif": "30 HARI",
- "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
- {
- "id": 74,
- "name": "Slowdns",
- "desc": "Config Untuk INTERNET GRATIS TANPA KUOTA",
- "price": 10000,
- "cat": "slowdns",
- "masa_aktif": "15 HARI",
- "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
- {
- "id": 75,
- "name": "Slowdns",
- "desc": "Config Untuk INTERNET GRATIS TANPA KUOTA",
- "price": 5000,
- "cat": "slowdns",
- "masa_aktif": "7 HARI",
- "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
-
- {
  "id": 2,
  "name": "AXIS MUSIK SPOTIFY BOOSTER",
  "desc": "Config Untuk Paket MUSIK BOOSTER AXIS Tidak Termasuk Paket",
@@ -145,16 +96,6 @@
  "cat": "IM3",
  "masa_aktif": "30 HARI",
  "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
-
- {
- "id": 13,
- "name": "THREE SOSMED",
- "desc": "Config Untuk Paket Sosmed Three Tidak Termasuk Paket Paket dapat di beli di aplikasi myim3",
- "price": 10000,
- "cat": "TRI",
- "masa_aktif": "30 HARI",
- "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
-
  {
  "id": 14,
  "name": "XL TIKTOK",
@@ -304,15 +245,6 @@
  "desc": "Config Untuk Paket Im3 Fredoom appsFun Tidak Termasuk Paket Paket dapat di beli di aplikasi myim3",
  "price": 5000,
  "cat": "IM3",
- "masa_aktif": "15 HARI",
- "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
-
- {
- "id": 32,
- "name": "THREE SOSMED",
- "desc": "Config Untuk Paket Sosmed Three Tidak Termasuk Paket Paket dapat di beli di aplikasi myim3",
- "price": 5000,
- "cat": "TRI",
  "masa_aktif": "15 HARI",
  "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
 
@@ -468,16 +400,6 @@
  "cat": "IM3",
  "masa_aktif": "7 HARI",
  "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
-
- {
- "id": 51,
- "name": "THREE SOSMED",
- "desc": "Config Untuk Paket Sosmed Three Tidak Termasuk Paket Paket dapat di beli di aplikasi myim3",
- "price": 3000,
- "cat": "TRI",
- "masa_aktif": "7 HARI",
- "img": "https://raw.githubusercontent.com/Diah082/Vip/main/Assets/New.png" },
-
  {
  "id": 52,
  "name": "XL TIKTOK",
